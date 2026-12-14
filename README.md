@@ -1,101 +1,117 @@
-# Calorie Tracker
+<div align="center">
+  <img src="./public/favicon.svg" alt="Calorie Tracker logo" width="64" />
+  <h1>Calorie Tracker</h1>
+  <p><a href="#english">English</a> | <a href="#español">Español</a></p>
+</div>
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <img src="./docs/screenshots/calorietracker_1.png" alt="Calorie Tracker" width="85%" />
+</p>
 
 ---
 
+<a name="english"></a>
+
 ## English
 
-This is a practice project built with React, TypeScript, and TailwindCSS. It is a calorie and exercise tracker that allows users to log their meals and workouts, and monitor the difference between calories consumed and burned. This project focuses on using `useReducer` combined with the **Context API** for global state management and `localStorage` for data persistence.
+Calorie and exercise tracking web application built with React, TypeScript, Tailwind CSS, and Vite.
 
-Demo: [calorietracker.thepuchadesproject.com](https://calorietracker.thepuchadesproject.com)
+**Live Demo:** [calorietracker.thepuchadesproject.com](https://calorietracker.thepuchadesproject.com)
 
 ### What the project does
 
-- Logs food and exercise activities.
-- Validates data entry forms.
-- Displays an activity list with edit and delete options.
-- Calculates and shows a summary of consumed calories, burned calories, and the total differential.
-- Persists all data using local storage.
-- Uses `useReducer` alongside the **Context API** and a custom hook (`useActivity`) for clean, global state management without prop drilling.
-- Styled with TailwindCSS for a clean and responsive layout.
+This application lets users log their daily meals and workouts, edit or delete entries, and monitor the balance between calories consumed and calories burned. It is focused on clean global state management using `useReducer` combined with the **Context API** (`ActivityContext`), a custom hook (`useActivity`), and automatic persistence in `localStorage` without prop drilling.
 
-### Tech stack
+### Tech Stack
 
-- React 19
-- TypeScript
-- TailwindCSS
-- Vite
+* **Library:** React 19
+* **Language:** TypeScript
+* **Styling & Icons:** Tailwind CSS v4 (`@tailwindcss/vite`), Heroicons
+* **State & Persistence:** React Context API, `useReducer`, `localStorage`
+* **Utilities & Development Tools:** uuid, Vite, Oxlint
 
-### Next steps / Roadmap
+### Roadmap
 
-As I work through the project, I plan to complete the following:
+- [x] Initial project setup and responsive layout with Vite, React 19, TypeScript, and Tailwind CSS
+- [x] Activity categories (`Food` and `Exercise`) and TypeScript type definitions
+- [x] Activity entry form with input validation and unique ID generation (`uuid`)
+- [x] Global state management with `useReducer`, Context API, and custom hook (`useActivity`)
+- [x] Activity list with edit, delete, and app reset actions
+- [x] Calorie summary displaying consumed, burned, and net calories
+- [x] Automatic data persistence with `localStorage`
 
-- [x] Initial setup and main layout with TailwindCSS.
-- [x] Create and validate data entry forms.
-- [x] Full `useReducer` implementation.
-- [x] Activity list with edit and delete options.
-- [x] Summary components for consumed calories, burned calories, and the differential.
-- [x] Local storage persistence.
-- [x] Context API integration and custom hook to avoid prop drilling.
+### Local Installation
 
-### How to run it locally
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/ThePuchadesProject/calorie-tracker.git
+   cd calorie-tracker
+   ```
 
-1. Clone the repository.
 2. Install dependencies:
    ```bash
    npm install
    ```
+
 3. Start the development server:
    ```bash
    npm run dev
    ```
+   The application will run locally at `http://localhost:5173`. You can also build for production with `npm run build`, preview the build with `npm run preview`, or run the linter with `npm run lint`.
 
 ---
 
+<a name="español"></a>
+
 ## Español
 
-Este es un proyecto de práctica desarrollado con React, TypeScript y TailwindCSS. Es un contador de calorías y ejercicios que permite a los usuarios registrar sus comidas y entrenamientos, y monitorizar la diferencia entre las calorías consumidas y quemadas. Este proyecto se centra en el uso de `useReducer` combinado con la **Context API** para la gestión global del estado y `localStorage` para la persistencia de datos.
+Aplicación web para el seguimiento de calorías y ejercicios desarrollada con React, TypeScript, Tailwind CSS y Vite.
 
-Demo: [calorietracker.thepuchadesproject.com](https://calorietracker.thepuchadesproject.com)
+**Demo en vivo:** [calorietracker.thepuchadesproject.com](https://calorietracker.thepuchadesproject.com)
 
 ### Qué hace el proyecto
 
-- Registra actividades de comida y ejercicio.
-- Valida los formularios de entrada de datos.
-- Muestra una lista de actividades con opciones para editar y eliminar.
-- Calcula y muestra un resumen de las calorías consumidas, quemadas y el diferencial total.
-- Persiste todos los datos utilizando localStorage.
-- Utiliza `useReducer` junto con la **Context API** y un custom hook (`useActivity`) para una gestión limpia del estado global sin prop drilling.
-- Interfaz maquetada con TailwindCSS, limpia y adaptada a móviles.
+Esta aplicación permite a los usuarios registrar sus comidas y entrenamientos diarios, editar o eliminar registros y controlar el balance entre las calorías consumidas y quemadas. El proyecto se centra en una gestión limpia del estado global mediante `useReducer` combinado con la **Context API** (`ActivityContext`), un custom hook (`useActivity`) y persistencia automática en `localStorage` sin prop drilling.
 
-### Tecnologías utilizadas
+### Tech Stack
 
-- React 19
-- TypeScript
-- TailwindCSS
-- Vite
+* **Librería:** React 19
+* **Lenguaje:** TypeScript
+* **Estilos e Iconos:** Tailwind CSS v4 (`@tailwindcss/vite`), Heroicons
+* **Estado y Persistencia:** React Context API, `useReducer`, `localStorage`
+* **Utilidades y Herramientas de desarrollo:** uuid, Vite, Oxlint
 
-### Próximos pasos / Hoja de ruta
+### Roadmap
 
-A medida que avance en el proyecto, iré completando:
+- [x] Configuración inicial del proyecto y diseño adaptable con Vite, React 19, TypeScript y Tailwind CSS
+- [x] Categorías de actividad (`Food` y `Exercise`) y definiciones de tipos en TypeScript
+- [x] Formulario de registro de actividades con validación de datos e IDs únicos (`uuid`)
+- [x] Gestión global del estado con `useReducer`, Context API y custom hook (`useActivity`)
+- [x] Listado de actividades con opciones para editar, eliminar y reiniciar la aplicación
+- [x] Resumen de calorías consumidas, quemadas y diferencial neto
+- [x] Persistencia automática de datos con `localStorage`
 
-- [x] Configuración inicial y contenedores principales con TailwindCSS.
-- [x] Creación y validación de formularios de entrada de datos.
-- [x] Implementación completa de `useReducer`.
-- [x] Listado de actividades con opciones para editar y eliminar.
-- [x] Componentes de resumen para calorías consumidas, quemadas y el diferencial.
-- [x] Almacenamiento en `localStorage`.
-- [x] Integración de Context API y custom hook para evitar el prop drilling.
+### Instalación local
 
-### Cómo ejecutarlo en local
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/ThePuchadesProject/calorie-tracker.git
+   cd calorie-tracker
+   ```
 
-1. Clona el repositorio.
 2. Instala las dependencias:
    ```bash
    npm install
    ```
+
 3. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
    ```
+   La aplicación estará disponible localmente en `http://localhost:5173`. También puedes generar la build de producción con `npm run build`, previsualizarla con `npm run preview` o ejecutar el linter con `npm run lint`.
+
+---
+
+## Author / Autor
+
+* **The Puchades Project** - [thepuchadesproject.com](https://thepuchadesproject.com)
